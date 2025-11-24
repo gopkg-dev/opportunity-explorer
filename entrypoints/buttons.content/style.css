@@ -1,0 +1,12 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.ant-modal-footer {
+    margin-top: 24px !important;
+}
+
+.anticon-spin {
+    display: inline-flex !important;
+}

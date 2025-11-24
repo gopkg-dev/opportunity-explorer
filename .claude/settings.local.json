@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.npmjs.com)",
+      "WebSearch",
+      "mcp__fetch__imageFetch",
+      "Bash(npm install:*)",
+      "Bash(xargs grep:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

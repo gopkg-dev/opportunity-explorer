@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "Origin",
+          "operation": "set",
+          "value": "https://sellercentral.amazon.com"
+        },
+        {
+          "header": "Referer",
+          "operation": "set",
+          "value": "https://sellercentral.amazon.com/"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "https://sellercentral.amazon.com/*"
+    }
+  }
+]
