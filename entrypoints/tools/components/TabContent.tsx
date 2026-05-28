@@ -24,8 +24,24 @@ export const TabContent: React.FC<TabContentProps> = ({ icon, title, extra, chil
                 </Space>
             }
             extra={extra}
-            style={{ border: 'none', background: contentBackground }}
-            styles={{ body: { padding: '8px' } }}
+            style={{
+                border: 'none',
+                background: contentBackground,
+                height: '100vh',
+                display: 'flex',
+                flexDirection: 'column',
+                overflow: 'hidden'
+            }}
+            styles={{
+                body: {
+                    padding: '8px',
+                    flex: 1,
+                    minHeight: 0,
+                    overflow: 'hidden',
+                    display: 'flex',
+                    flexDirection: 'column'
+                }
+            }}
         >
             {children}
         </Card>

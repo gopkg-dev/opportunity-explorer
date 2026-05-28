@@ -35,6 +35,9 @@ export const delay = (ms: number): Promise<void> => {
     });
 };
 
+export const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+export const randomDelay = (min: number, max: number) => Math.floor(Math.random() * (max - min + 1) + min);
+
 /**
  * 将数组拆分为指定大小的多个数组
  * @param array
